@@ -1,4 +1,4 @@
-![One Step Ahead App Icon](https://user-images.githubusercontent.com/40375449/178131739-ec199982-9f1f-4306-8ac6-0fe4b3d506ec.png)
+![IMG_0617](https://user-images.githubusercontent.com/40375449/178132589-5c584693-b2af-40cc-869e-8ab6942faccc.png)
 
 # Collection of Personal Information
 
