@@ -4,5 +4,5 @@
 
 Please see the sidebar or the links below for the game information available here.
 
-* Support Center
-* Privacy Policy
+* [Support Center](https://github.com/BaBingoBango/One-Step-Ahead/wiki/Support-Center)
+* [Privacy Policy](https://github.com/BaBingoBango/One-Step-Ahead/wiki/Privacy-Policy)
