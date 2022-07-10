@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/40375449/178134040-4d499960-86dc-4251-b32a-6148770df750.png" alt="bookImage" width="100"/>
+<img src="https://user-images.githubusercontent.com/40375449/178134080-435a6b7e-0f64-47e9-b26c-3c1a6cf48dea.png" alt="bookImage" width="100"/>
 
 **Welcome to the One Step Ahead wiki!**
 
