@@ -8,6 +8,6 @@ The best way to receive support as soon as possible is to contact the official s
 
 # Leaving Feedback
 
-If you’d like to leave general feedback of any kind, please use the same support email (proper.griffon-0s@icloud.com) - as with support email, I will be sure to reply as soon as I am able!
+If you’d like to leave general feedback of any kind, please use the same email (proper.griffon-0s@icloud.com) - as with support mail, I will be sure to reply as soon as I am able!
 
 You can also leave feedback by leaving a review on the game’s App Store page - both star reviews and comments are always appreciated! :)
