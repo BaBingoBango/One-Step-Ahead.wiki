@@ -1,4 +1,4 @@
-![IMG_0617](https://user-images.githubusercontent.com/40375449/178132589-5c584693-b2af-40cc-869e-8ab6942faccc.png)
+<img src="https://user-images.githubusercontent.com/40375449/178132696-47284521-2fcb-4b61-b428-9a7b84bc74ba.png" alt="handImage" width="100"/>
 
 # Collection of Personal Information
 
