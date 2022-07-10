@@ -1,3 +1,4 @@
-![One Step Ahead App Icon](https://user-images.githubusercontent.com/40375449/178131727-7c400c9b-75e2-4683-b235-856dec8d7fd8.png)
+<img src="https://user-images.githubusercontent.com/40375449/178132871-b20fdfa0-ee49-4969-b46e-5085cd4f8e30.png" alt="questionMarkImage" width="100"/>
 
 **Welcome to the Support Center!**
+
