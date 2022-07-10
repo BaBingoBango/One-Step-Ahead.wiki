@@ -1,4 +1,6 @@
-![One Step Ahead App Icon](https://user-images.githubusercontent.com/40375449/178131610-8551a5ed-1ab4-4d58-8e07-1e5d76b86769.png)
+
+![IMG_0619](https://user-images.githubusercontent.com/40375449/178133882-4b271416-4ab5-47d4-a523-4d632fc4894f.png)
+
 
 **Welcome to the One Step Ahead wiki!**
 
