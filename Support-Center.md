@@ -4,4 +4,10 @@
 
 First off, sorry you’re having issues with One Step Ahead!
 
-The best way to receive support as soon as possible is to contact the official support email with your question: proper.griffon-0s@icloud.com
+The best way to receive support as soon as possible is to contact the official support email with your question: proper.griffon-0s@icloud.com. I will do my best to get back to you as soon as I can!
+
+# Leaving Feedback
+
+If you’d like to leave general feedback of any kind, please use the same support email (proper.griffon-0s@icloud.com) - as with support email, I will be sure to reply as soon as I am able!
+
+You can also leave feedback by leaving a review on the game’s App Store page - both star reviews and comments are always appreciated! :)
