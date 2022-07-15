@@ -2,7 +2,7 @@
 
 **Welcome to the One Step Ahead wiki!**
 
-Please see the sidebar or the links below for the a summary of the information you can find here.
+Please see the sidebar or the links below for a summary of the information you can find here.
 
 * [Support Center](https://github.com/BaBingoBango/One-Step-Ahead/wiki/Support-Center)
 * [Privacy Policy](https://github.com/BaBingoBango/One-Step-Ahead/wiki/Privacy-Policy)
